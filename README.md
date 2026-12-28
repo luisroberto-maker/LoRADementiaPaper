@@ -112,3 +112,7 @@ In these files, p values are rounded to four decimals, so `0.0` means p < 0.0001
 ## Acknowledgment of the corpus
 
 Becker, J. T., Boller, F., Lopez, O. L., Saxton, J., and McGonigle, K. L. (1994). The natural history of Alzheimer's disease: description of study cohort and accuracy of diagnosis. *Archives of Neurology*, 51(6), 585–594.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The license does not cover the Pitt Corpus, which is subject to the DementiaBank terms of use.
