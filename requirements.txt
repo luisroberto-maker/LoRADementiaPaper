@@ -1,0 +1,12 @@
+# Versions used for the reported results (Python 3.13.18, PyTorch 2.14.1 with CUDA 13.0).
+# Install PyTorch separately for your system: https://pytorch.org
+transformers==5.24.1
+peft==0.22.0
+scikit-learn==1.6.1
+# Versions of the packages below were not recorded.
+numpy
+pandas
+scipy
+nltk
+contractions
+jinja2

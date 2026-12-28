@@ -1,0 +1,9 @@
+task,A,B,accuracy diff. or OR,95% CI low,95% CI high,p
+detection,Gradient boosting + frozen,Demographics only,0.1859,0.1175,0.2568,0.0002
+detection,"LoRA (LP), no augmentation",Demographics only,0.183,0.1196,0.2505,0.0002
+detection,"OR of language score per SD, unadjusted",,14.0151,9.0976,25.407,
+detection,"OR of language score per SD, adjusted",,11.5444,7.8533,23.3643,
+staging,Gradient boosting + frozen,Demographics only,0.1289,0.0405,0.2174,0.0104
+staging,"LoRA (LP), no augmentation",Demographics only,0.1363,0.047,0.227,0.0052
+staging,"OR of language score per SD, unadjusted",,2.6131,1.8624,3.9163,
+staging,"OR of language score per SD, adjusted",,2.6405,1.9529,4.0485,

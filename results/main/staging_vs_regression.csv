@@ -1,0 +1,7 @@
+approach,model,accuracy,F1,AUC
+Classifier,SVM + frozen,0.667 ± 0.057,0.662 ± 0.058,0.753 ± 0.068
+Classifier,"LoRA (LP), no augmentation",0.679 ± 0.021,0.668 ± 0.022,0.733 ± 0.051
+Classifier,LoRA (LP) + GPT-2,0.664 ± 0.049,0.657 ± 0.050,0.738 ± 0.068
+"Regressor, cut-off 20",SVR,0.689 ± 0.044,0.676 ± 0.040,0.782 ± 0.031
+"Regressor, cut-off 20","LoRA (LP), no augmentation",0.646 ± 0.057,0.627 ± 0.055,0.738 ± 0.041
+"Regressor, cut-off 20",LoRA (LP) + GPT-2,0.650 ± 0.063,0.632 ± 0.078,0.729 ± 0.063

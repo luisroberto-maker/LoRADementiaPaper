@@ -1,0 +1,13 @@
+task,variant,incorrect rule,reference,inflation (accuracy),95% CI low,95% CI high
+detection,"LoRA, inner training set","test, lowest loss (incorrect)",inner validation,-0.0007,-0.0134,0.0113
+detection,"LoRA, inner training set","test, highest accuracy (incorrect)",inner validation,0.0164,0.0014,0.0319
+detection,"LoRA, full outer training set","test, lowest loss (incorrect)",last epoch (no selection),0.0114,-0.0048,0.0297
+detection,"LoRA, full outer training set","test, highest accuracy (incorrect)",last epoch (no selection),0.0207,0.0067,0.0371
+detection,"LoRA + GPT-2, inner training set","test, lowest loss (incorrect)",inner validation,0.0028,-0.0106,0.0174
+detection,"LoRA + GPT-2, inner training set","test, highest accuracy (incorrect)",inner validation,0.01,0.0,0.0205
+staging,"LoRA, inner training set","test, lowest loss (incorrect)",inner validation,0.0074,-0.0091,0.0253
+staging,"LoRA, inner training set","test, highest accuracy (incorrect)",inner validation,0.0267,-0.0027,0.0571
+staging,"LoRA, full outer training set","test, lowest loss (incorrect)",last epoch (no selection),-0.0059,-0.0382,0.024
+staging,"LoRA, full outer training set","test, highest accuracy (incorrect)",last epoch (no selection),0.0267,-0.0044,0.0582
+staging,"LoRA + GPT-2, inner training set","test, lowest loss (incorrect)",inner validation,0.0015,-0.0185,0.0225
+staging,"LoRA + GPT-2, inner training set","test, highest accuracy (incorrect)",inner validation,0.0385,0.0108,0.0673

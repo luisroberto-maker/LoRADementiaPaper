@@ -1,0 +1,7 @@
+task,A,B,squared error diff. (A-B),95% CI low,95% CI high,p,Holm p
+reg_ad,"LoRA (LP), no augmentation",SVR,2.5706,1.0233,4.2189,0.002,0.008
+reg_ad,LoRA (LP) + GPT-2,"LoRA (LP), no augmentation",0.956,-0.3502,2.2401,0.1562,0.2539
+reg_ad,SVR,Training mean (baseline),-6.1447,-8.3177,-4.0983,0.0002,0.0012
+reg_all,"LoRA (LP), no augmentation",SVR,1.4651,0.0995,2.853,0.0398,0.1194
+reg_all,LoRA (LP) + GPT-2,"LoRA (LP), no augmentation",0.7202,-0.2035,1.6442,0.127,0.2539
+reg_all,SVR,Training mean (baseline),-21.4055,-25.0843,-17.8205,0.0002,0.0012

@@ -1,0 +1,9 @@
+task,text,n,words,TTR (50 words),pauses/word,repetitions/100,4-gram overlap,AUC real vs synthetic
+detection,Real (sources),626,111.104,0.684,0.14,0.894,,
+detection,GPT-2,762,133.589,0.55,0.204,0.519,0.088,0.999
+detection,rule-based,762,112.661,0.698,0.14,0.926,0.698,0.972
+detection,WordNet,762,112.576,0.693,0.14,0.884,0.812,0.901
+staging,Real (sources),245,110.057,0.664,0.151,1.486,,
+staging,GPT-2,369,158.873,0.558,0.232,0.719,0.083,1.0
+staging,rule-based,369,111.238,0.682,0.149,1.377,0.723,0.937
+staging,WordNet,369,111.149,0.676,0.149,1.322,0.829,0.873

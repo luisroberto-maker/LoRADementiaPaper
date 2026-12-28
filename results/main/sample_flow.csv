@@ -1,0 +1,12 @@
+step,recordings,participants
+Controls with a transcript,243,99
+Controls with MMSE at the same visit,182,96
+"Dementia folder, transcripts available",306,193
+  excluded: diagnosis other than AD,51,26
+  excluded: participant with MCI visits,2,1
+AD recordings eligible,253,167
+  excluded: no MMSE at that visit,20,14
+  excluded: MMSE < 10,8,8
+AD recordings analyzed,225,161
+  mild (MMSE >= 20),107,82
+  moderate (10 <= MMSE < 20),118,99

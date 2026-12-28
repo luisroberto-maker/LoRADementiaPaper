@@ -1,0 +1,7 @@
+comparison,variable,test,p,Cohen's d
+HC vs AD,age,Welch,0.0,-0.9513
+HC vs AD,educ,Welch,0.0,0.7539
+HC vs AD,sex,chi2,0.1441,
+AD mild vs AD moderate,age,Welch,0.3285,-0.1544
+AD mild vs AD moderate,educ,Welch,0.0864,0.2719
+AD mild vs AD moderate,sex,chi2,0.8588,

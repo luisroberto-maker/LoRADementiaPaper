@@ -1,0 +1,17 @@
+task,conf,runs,median_epoch,n_training,parameters
+detection,lora_random_head,15,5.0,319.0,715010
+detection,lora_lp,15,3.0,319.0,715010
+detection,lora_lp_gpt2,15,4.0,471.4,715010
+detection,lora_lp_rules,15,2.0,471.4,715010
+detection,lora_lp_no_pauses,15,3.0,319.0,715010
+detection,lora_lp_wordnet,15,2.0,471.4,715010
+staging,lora_random_head,15,7.0,155.8,715010
+staging,lora_lp,15,4.0,155.8,715010
+staging,lora_lp_gpt2,15,3.0,229.6,715010
+staging,lora_lp_rules,15,2.0,229.6,715010
+staging,lora_lp_no_pauses,15,3.0,155.8,715010
+staging,lora_lp_wordnet,15,3.0,229.6,715010
+reg_ad,lora_lp,15,5.0,155.8,714241
+reg_ad,lora_lp_gpt2,15,4.0,229.6,714241
+reg_all,lora_lp,15,6.0,278.2,714241
+reg_all,lora_lp_gpt2,15,6.0,411.4,714241

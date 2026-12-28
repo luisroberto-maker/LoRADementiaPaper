@@ -1,0 +1,53 @@
+{
+ "python": "3.13.18",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "peft": "0.22.0",
+ "scikit-learn": "1.6.1",
+ "GPU": "Tesla T4",
+ "config": {
+  "model": "roberta-base",
+  "gpt2": "gpt2",
+  "n_folds": 5,
+  "max_len": 512,
+  "batch": 8,
+  "layers": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "lr_lp": 0.001,
+  "epochs_lp": 5,
+  "lr_ft": 0.0003,
+  "epochs_ft": 8,
+  "weight_decay": 0.01,
+  "gpt2_epochs": 4,
+  "gpt2_lr": 0.0001,
+  "gpt2_batch": 4,
+  "gpt2_dropout": 0.1,
+  "gpt2_max_len": 512,
+  "anchor_words": 10,
+  "max_new_tokens": 200,
+  "temperature": 0.9,
+  "top_p": 0.9,
+  "bins_mmse": [
+   10,
+   15,
+   20,
+   25,
+   31
+  ],
+  "max_var": 3,
+  "keep_filled_pauses": false
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ]
+}

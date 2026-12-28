@@ -1,0 +1,24 @@
+# Never commit corpus data, synthetic texts or participant-level predictions
+*.cha
+*.mp3
+*.wav
+Pitt*.csv
+Pitt*.xls*
+Transcripts/
+PittCorpus/
+outputs/
+synthetic/
+pred/
+diag/
+blind_sheet/
+*.json
+!results/main/environment.json
+# Model weights
+*.safetensors
+*.bin
+*.pt
+# Python and system files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+__MACOSX/

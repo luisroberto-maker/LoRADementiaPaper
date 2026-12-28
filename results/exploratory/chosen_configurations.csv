@@ -1,0 +1,41 @@
+task,model,fold,seed,conf
+detection,LoRA without GPT-2,0,0,mean
+detection,LoRA without GPT-2,1,0,mean
+detection,LoRA without GPT-2,2,0,mean
+detection,LoRA without GPT-2,3,0,mean
+detection,LoRA without GPT-2,4,0,mean
+detection,LoRA with GPT-2,0,0,gpt2
+detection,LoRA with GPT-2,1,0,mean_gpt2
+detection,LoRA with GPT-2,2,0,mean_gpt2
+detection,LoRA with GPT-2,3,0,mean_gpt2
+detection,LoRA with GPT-2,4,0,mean_gpt2
+detection,LoRA (all),0,0,mean
+detection,LoRA (all),1,0,mean
+detection,LoRA (all),2,0,mean_gpt2
+detection,LoRA (all),3,0,mean_gpt2
+detection,LoRA (all),4,0,mean_gpt2
+detection,Classical,0,0,top4|hgb_d3
+detection,Classical,1,0,top4|svm_C1_gscale
+detection,Classical,2,0,s|svm_C10_g0.01
+detection,Classical,3,0,top4|lr_C1
+detection,Classical,4,0,top4|svm_C1_g0.01
+staging,LoRA without GPT-2,0,0,mean
+staging,LoRA without GPT-2,1,0,mean
+staging,LoRA without GPT-2,2,0,mean
+staging,LoRA without GPT-2,3,0,mean
+staging,LoRA without GPT-2,4,0,mean
+staging,LoRA with GPT-2,0,0,mean_gpt2
+staging,LoRA with GPT-2,1,0,mean_gpt2
+staging,LoRA with GPT-2,2,0,mean_gpt2
+staging,LoRA with GPT-2,3,0,mean_gpt2
+staging,LoRA with GPT-2,4,0,mean_gpt2
+staging,LoRA (all),0,0,mean
+staging,LoRA (all),1,0,mean
+staging,LoRA (all),2,0,mean
+staging,LoRA (all),3,0,mean_gpt2
+staging,LoRA (all),4,0,mean
+staging,Classical,0,0,mean|hgb_dNone
+staging,Classical,1,0,top4|svm_C1_g0.01
+staging,Classical,2,0,mean|svm_C0.1_gscale
+staging,Classical,3,0,top4|svm_C0.1_gscale
+staging,Classical,4,0,mean|hgb_d3

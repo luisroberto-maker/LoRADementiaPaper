@@ -1,0 +1,23 @@
+task,variant,epoch chosen with,accuracy,F1,AUC
+detection,"LoRA, inner training set",inner validation,0.825 ± 0.033,0.822 ± 0.032,0.911 ± 0.017
+detection,"LoRA, inner training set",last epoch (no selection),0.831 ± 0.043,0.827 ± 0.044,0.914 ± 0.017
+detection,"LoRA, inner training set","test, lowest loss (incorrect)",0.825 ± 0.031,0.822 ± 0.031,0.910 ± 0.016
+detection,"LoRA, inner training set","test, highest accuracy (incorrect)",0.842 ± 0.039,0.839 ± 0.039,0.913 ± 0.016
+detection,"LoRA, full outer training set",last epoch (no selection),0.831 ± 0.042,0.827 ± 0.042,0.918 ± 0.013
+detection,"LoRA, full outer training set","test, lowest loss (incorrect)",0.843 ± 0.023,0.839 ± 0.024,0.917 ± 0.012
+detection,"LoRA, full outer training set","test, highest accuracy (incorrect)",0.852 ± 0.022,0.849 ± 0.023,0.918 ± 0.012
+detection,"LoRA + GPT-2, inner training set",inner validation,0.832 ± 0.030,0.829 ± 0.031,0.913 ± 0.017
+detection,"LoRA + GPT-2, inner training set",last epoch (no selection),0.823 ± 0.031,0.818 ± 0.032,0.914 ± 0.023
+detection,"LoRA + GPT-2, inner training set","test, lowest loss (incorrect)",0.835 ± 0.027,0.833 ± 0.028,0.916 ± 0.015
+detection,"LoRA + GPT-2, inner training set","test, highest accuracy (incorrect)",0.842 ± 0.025,0.839 ± 0.025,0.918 ± 0.014
+staging,"LoRA, inner training set",inner validation,0.679 ± 0.057,0.674 ± 0.059,0.744 ± 0.060
+staging,"LoRA, inner training set",last epoch (no selection),0.687 ± 0.059,0.682 ± 0.060,0.753 ± 0.059
+staging,"LoRA, inner training set","test, lowest loss (incorrect)",0.686 ± 0.064,0.683 ± 0.064,0.747 ± 0.065
+staging,"LoRA, inner training set","test, highest accuracy (incorrect)",0.705 ± 0.054,0.699 ± 0.057,0.748 ± 0.064
+staging,"LoRA, full outer training set",last epoch (no selection),0.681 ± 0.064,0.677 ± 0.063,0.760 ± 0.075
+staging,"LoRA, full outer training set","test, lowest loss (incorrect)",0.676 ± 0.075,0.670 ± 0.075,0.759 ± 0.078
+staging,"LoRA, full outer training set","test, highest accuracy (incorrect)",0.708 ± 0.050,0.698 ± 0.058,0.753 ± 0.064
+staging,"LoRA + GPT-2, inner training set",inner validation,0.667 ± 0.037,0.662 ± 0.039,0.740 ± 0.070
+staging,"LoRA + GPT-2, inner training set",last epoch (no selection),0.671 ± 0.045,0.667 ± 0.044,0.754 ± 0.054
+staging,"LoRA + GPT-2, inner training set","test, lowest loss (incorrect)",0.668 ± 0.048,0.664 ± 0.047,0.742 ± 0.071
+staging,"LoRA + GPT-2, inner training set","test, highest accuracy (incorrect)",0.705 ± 0.036,0.697 ± 0.037,0.741 ± 0.056

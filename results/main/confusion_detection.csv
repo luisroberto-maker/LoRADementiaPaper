@@ -1,0 +1,11 @@
+model,TN,FP,FN,TP
+Logistic regression + frozen,212.0,31.0,47.0,178.0
+SVM + frozen,210.0,33.0,53.0,172.0
+SVM + frozen + SMOTE,207.0,36.0,50.0,175.0
+Gradient boosting + frozen,207.0,36.0,42.0,183.0
+"LoRA (LP), no augmentation",212.7,30.3,49.0,176.0
+LoRA (LP) + GPT-2,214.0,29.0,50.3,174.7
+LoRA (random head),210.0,33.0,46.7,178.3
+LoRA (LP) + rule-based,213.7,29.3,55.0,170.0
+LoRA (LP) + WordNet,213.0,30.0,54.0,171.0
+"LoRA (LP), no pause tokens",209.7,33.3,53.7,171.3

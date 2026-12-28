@@ -1,0 +1,11 @@
+task,fold,training,validation,test,majority_class
+detection,0,314,60,94,0.585
+detection,1,321,53,94,0.532
+detection,2,322,52,94,0.521
+detection,3,321,54,93,0.516
+detection,4,317,58,93,0.559
+staging,0,154,26,45,0.511
+staging,1,160,20,45,0.511
+staging,2,155,25,45,0.511
+staging,3,154,26,45,0.578
+staging,4,156,24,45,0.533

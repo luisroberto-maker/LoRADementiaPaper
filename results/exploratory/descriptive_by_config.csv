@@ -1,0 +1,9 @@
+task,config,inner AUC,accuracy outer,AUC outer
+detection,base,0.907,0.827 ± 0.029,0.912 ± 0.017
+detection,mean,0.913,0.846 ± 0.019,0.918 ± 0.024
+detection,gpt2,0.91,0.831 ± 0.021,0.921 ± 0.014
+detection,mean_gpt2,0.915,0.842 ± 0.014,0.922 ± 0.017
+staging,base,0.704,0.702 ± 0.051,0.754 ± 0.063
+staging,mean,0.751,0.671 ± 0.100,0.782 ± 0.090
+staging,gpt2,0.72,0.689 ± 0.050,0.754 ± 0.063
+staging,mean_gpt2,0.748,0.698 ± 0.110,0.787 ± 0.101
